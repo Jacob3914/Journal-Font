@@ -1,0 +1,15 @@
+{
+  "spec": 1,
+  "name": "Journal Bold",
+  "previewText": "The quick brown fox jumps over the lazy dog 1234567890",
+  "main": {
+    "ggsans-Normal": "https://raw.githubusercontent.com/Jacob3914/Journal-Font/main/Journal-Bold.otf",
+    "ggsans-Medium": "https://raw.githubusercontent.com/Jacob3914/Journal-Font/main/Journal-Bold.otf",
+    "ggsans-Semibold": "https://raw.githubusercontent.com/Jacob3914/Journal-Font/main/Journal-Bold.otf",
+    "ggsans-Bold": "https://raw.githubusercontent.com/Jacob3914/Journal-Font/main/Journal-Bold.otf",
+    "ggsans-ExtraBold": "https://raw.githubusercontent.com/Jacob3914/Journal-Font/main/Journal-Bold.otf",
+    "NotoSans-Normal": "https://raw.githubusercontent.com/Jacob3914/Journal-Font/main/Journal-Bold.otf",
+    "NotoSans-Medium": "https://raw.githubusercontent.com/Jacob3914/Journal-Font/main/Journal-Bold.otf",
+    "NotoSans-Bold": "https://raw.githubusercontent.com/Jacob3914/Journal-Font/main/Journal-Bold.otf"
+  }
+}
